@@ -1,0 +1,16 @@
+{
+  "ferelightUrl": "",
+  "vitrivrUrl": "",
+
+  "ferelightDataURL": "",
+  "vitrivrDataURL": "",
+  "vitrivrResultsPath": "",
+
+  "retrievalEngine": "",
+
+  "dres": {
+    "apiBaseURL": "",
+    "username": "",
+    "password": ""
+  }
+}
